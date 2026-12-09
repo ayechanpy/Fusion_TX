@@ -30,3 +30,7 @@ Fusion gene filtering pipeline for long-read transcriptome sequencing. This pipe
 - Step 4: analysis.py
   (1) Step 3 output.txt
   (2) .repeatmasker.out file
+
+#Example input file
+- SRR28589557_500.fastq (first 500 reads of SRR28589557 (Homo sapiens; Mus musculus; RNA-Seq, MinION )
+  
